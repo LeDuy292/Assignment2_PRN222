@@ -1,0 +1,46 @@
+D:\Ky7\PRN222\SP26_PRN222\SP26_PRN222\GalleryRepositories\bin\Debug\net8.0\GalleryRepositories.deps.json
+D:\Ky7\PRN222\SP26_PRN222\SP26_PRN222\GalleryRepositories\bin\Debug\net8.0\GalleryRepositories.dll
+D:\Ky7\PRN222\SP26_PRN222\SP26_PRN222\GalleryRepositories\bin\Debug\net8.0\GalleryRepositories.pdb
+D:\Ky7\PRN222\SP26_PRN222\SP26_PRN222\GalleryRepositories\bin\Debug\net8.0\GalleryBusiness.dll
+D:\Ky7\PRN222\SP26_PRN222\SP26_PRN222\GalleryRepositories\bin\Debug\net8.0\GalleryBusiness.pdb
+D:\Ky7\PRN222\SP26_PRN222\SP26_PRN222\GalleryRepositories\obj\Debug\net8.0\GalleryRepositories.csproj.AssemblyReference.cache
+D:\Ky7\PRN222\SP26_PRN222\SP26_PRN222\GalleryRepositories\obj\Debug\net8.0\GalleryRepositories.GeneratedMSBuildEditorConfig.editorconfig
+D:\Ky7\PRN222\SP26_PRN222\SP26_PRN222\GalleryRepositories\obj\Debug\net8.0\GalleryRepositories.AssemblyInfoInputs.cache
+D:\Ky7\PRN222\SP26_PRN222\SP26_PRN222\GalleryRepositories\obj\Debug\net8.0\GalleryRepositories.AssemblyInfo.cs
+D:\Ky7\PRN222\SP26_PRN222\SP26_PRN222\GalleryRepositories\obj\Debug\net8.0\GalleryRepositories.csproj.CoreCompileInputs.cache
+D:\Ky7\PRN222\SP26_PRN222\SP26_PRN222\GalleryRepositories\obj\Debug\net8.0\GalleryR.3B8E7E3A.Up2Date
+D:\Ky7\PRN222\SP26_PRN222\SP26_PRN222\GalleryRepositories\obj\Debug\net8.0\GalleryRepositories.dll
+D:\Ky7\PRN222\SP26_PRN222\SP26_PRN222\GalleryRepositories\obj\Debug\net8.0\refint\GalleryRepositories.dll
+D:\Ky7\PRN222\SP26_PRN222\SP26_PRN222\GalleryRepositories\obj\Debug\net8.0\GalleryRepositories.pdb
+D:\Ky7\PRN222\SP26_PRN222\SP26_PRN222\GalleryRepositories\obj\Debug\net8.0\ref\GalleryRepositories.dll
+D:\Ky7\PRN222\SP26_PRN222\GalleryRepositories\bin\Debug\net8.0\GalleryRepositories.deps.json
+D:\Ky7\PRN222\SP26_PRN222\GalleryRepositories\bin\Debug\net8.0\GalleryRepositories.dll
+D:\Ky7\PRN222\SP26_PRN222\GalleryRepositories\bin\Debug\net8.0\GalleryRepositories.pdb
+D:\Ky7\PRN222\SP26_PRN222\GalleryRepositories\bin\Debug\net8.0\GalleryBusiness.dll
+D:\Ky7\PRN222\SP26_PRN222\GalleryRepositories\bin\Debug\net8.0\GalleryBusiness.pdb
+D:\Ky7\PRN222\SP26_PRN222\GalleryRepositories\obj\Debug\net8.0\GalleryRepositories.csproj.AssemblyReference.cache
+D:\Ky7\PRN222\SP26_PRN222\GalleryRepositories\obj\Debug\net8.0\GalleryRepositories.GeneratedMSBuildEditorConfig.editorconfig
+D:\Ky7\PRN222\SP26_PRN222\GalleryRepositories\obj\Debug\net8.0\GalleryRepositories.AssemblyInfoInputs.cache
+D:\Ky7\PRN222\SP26_PRN222\GalleryRepositories\obj\Debug\net8.0\GalleryRepositories.AssemblyInfo.cs
+D:\Ky7\PRN222\SP26_PRN222\GalleryRepositories\obj\Debug\net8.0\GalleryRepositories.csproj.CoreCompileInputs.cache
+D:\Ky7\PRN222\SP26_PRN222\GalleryRepositories\obj\Debug\net8.0\GalleryR.3B8E7E3A.Up2Date
+D:\Ky7\PRN222\SP26_PRN222\GalleryRepositories\obj\Debug\net8.0\GalleryRepositories.dll
+D:\Ky7\PRN222\SP26_PRN222\GalleryRepositories\obj\Debug\net8.0\refint\GalleryRepositories.dll
+D:\Ky7\PRN222\SP26_PRN222\GalleryRepositories\obj\Debug\net8.0\GalleryRepositories.pdb
+D:\Ky7\PRN222\SP26_PRN222\GalleryRepositories\obj\Debug\net8.0\ref\GalleryRepositories.dll
+D:\PRN222\New folder\PRN222_ASM2\SP26_PRN222\GalleryRepositories\bin\Debug\net8.0\GalleryRepositories.deps.json
+D:\PRN222\New folder\PRN222_ASM2\SP26_PRN222\GalleryRepositories\bin\Debug\net8.0\GalleryRepositories.dll
+D:\PRN222\New folder\PRN222_ASM2\SP26_PRN222\GalleryRepositories\bin\Debug\net8.0\GalleryRepositories.pdb
+D:\PRN222\New folder\PRN222_ASM2\SP26_PRN222\GalleryRepositories\bin\Debug\net8.0\GalleryBusiness.dll
+D:\PRN222\New folder\PRN222_ASM2\SP26_PRN222\GalleryRepositories\bin\Debug\net8.0\GalleryBusiness.pdb
+D:\PRN222\New folder\PRN222_ASM2\SP26_PRN222\GalleryRepositories\obj\Debug\net8.0\GalleryRepositories.csproj.AssemblyReference.cache
+D:\PRN222\New folder\PRN222_ASM2\SP26_PRN222\GalleryRepositories\obj\Debug\net8.0\GalleryRepositories.GeneratedMSBuildEditorConfig.editorconfig
+D:\PRN222\New folder\PRN222_ASM2\SP26_PRN222\GalleryRepositories\obj\Debug\net8.0\GalleryRepositories.AssemblyInfoInputs.cache
+D:\PRN222\New folder\PRN222_ASM2\SP26_PRN222\GalleryRepositories\obj\Debug\net8.0\GalleryRepositories.AssemblyInfo.cs
+D:\PRN222\New folder\PRN222_ASM2\SP26_PRN222\GalleryRepositories\obj\Debug\net8.0\GalleryRepositories.csproj.CoreCompileInputs.cache
+D:\PRN222\New folder\PRN222_ASM2\SP26_PRN222\GalleryRepositories\obj\Debug\net8.0\GalleryRepositories.sourcelink.json
+D:\PRN222\New folder\PRN222_ASM2\SP26_PRN222\GalleryRepositories\obj\Debug\net8.0\GalleryR.3B8E7E3A.Up2Date
+D:\PRN222\New folder\PRN222_ASM2\SP26_PRN222\GalleryRepositories\obj\Debug\net8.0\GalleryRepositories.dll
+D:\PRN222\New folder\PRN222_ASM2\SP26_PRN222\GalleryRepositories\obj\Debug\net8.0\refint\GalleryRepositories.dll
+D:\PRN222\New folder\PRN222_ASM2\SP26_PRN222\GalleryRepositories\obj\Debug\net8.0\GalleryRepositories.pdb
+D:\PRN222\New folder\PRN222_ASM2\SP26_PRN222\GalleryRepositories\obj\Debug\net8.0\ref\GalleryRepositories.dll
